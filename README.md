@@ -1,19 +1,17 @@
 # 📊 Amazon Sales Analytics
 
-An end-to-end Data Analytics project built using **PostgreSQL, Python, and Power BI**. This project demonstrates the complete analytics workflow, from database design and SQL analysis to Python-based exploratory data analysis and interactive Power BI dashboards.
+An end-to-end Data Analytics project that analyzes Amazon sales data using **PostgreSQL, Python, and Power BI** to uncover business insights through SQL queries, exploratory data analysis, and interactive dashboards.
 
 ---
 
 ## 📌 Project Overview
 
-The objective of this project is to analyze Amazon sales data and generate actionable business insights through SQL, Python, and Power BI.
+This project demonstrates the complete data analytics workflow:
 
-The project includes:
-
-- Database design using PostgreSQL
-- SQL queries for business analysis
-- Data cleaning and EDA using Python
-- Interactive Power BI dashboards
+- Database creation and normalization in PostgreSQL
+- Business analysis using SQL
+- Data cleaning and exploratory data analysis (EDA) using Python
+- Interactive dashboards built in Power BI
 - Business insights and KPI reporting
 
 ---
@@ -35,21 +33,21 @@ The project includes:
 ## 📂 Project Structure
 
 ```
-Amazon_Sales_Analytics
+Amazon-Sales-Analytics
 │
-├── Dataset
+├── Dataset/
 │   └── Amazon.csv
 │
-├── SQL
-│   └── Amazon_Sales_SQL.sql
+├── SQL/
+│   └── Amazon_Sales_Analytics_SQL.sql
 │
-├── Python
-│   └── Amazon_Sales_Data_Analysis.ipynb
+├── Python/
+│   └── Amazon_Sales_Analytics.ipynb
 │
-├── PowerBI
-│   └── amazon sales.pbix
+├── PowerBI/
+│   └── Amazon_Sales_Analytics_Dashboard.pbix
 │
-├── Images
+├── Images/
 │   ├── Dashboard_Page1.png
 │   ├── Dashboard_Page2.png
 │   └── Dashboard_Page3.png
@@ -59,7 +57,7 @@ Amazon_Sales_Analytics
 
 ---
 
-# 📈 Dashboard Pages
+# 📈 Dashboard Preview
 
 ## Executive Dashboard
 
@@ -79,64 +77,77 @@ Amazon_Sales_Analytics
 
 ---
 
-# 📊 Key Features
+# 📊 Key Performance Indicators (KPIs)
 
-### SQL Analysis
+- Total Revenue
+- Total Orders
+- Total Customers
+- Total Quantity Sold
+- Average Order Value
+- Average Quantity
+- Highest Customer Revenue
+- Highest Product Revenue
+- Total Products
+- Total Brands
+- Average Unit Price
 
-- Database Normalization
+---
+
+# 📊 Analysis Performed
+
+### SQL
+- Database normalization
 - Primary & Foreign Keys
 - Joins
+- Aggregate Functions
 - Common Table Expressions (CTEs)
 - Window Functions
 - Business Queries
-- KPI Analysis
 
-### Python Analysis
-
+### Python
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Correlation Analysis
 - Outlier Detection
-- Business Insights
 - Data Visualization
+- Business Insights
 
-### Power BI Dashboards
-
+### Power BI
 - Executive Dashboard
 - Customer Dashboard
 - Product Dashboard
 - KPI Cards
 - Slicers
 - Maps
-- Waterfall Chart
 - Treemap
+- Waterfall Chart
 - Decomposition Tree
-- Interactive Filtering
 
 ---
 
-# 📈 Key Business Insights
+# 💡 Key Business Insights
 
-- Electronics generated one of the highest revenues among all product categories.
-- Most customers preferred Credit Card payments.
+- Electronics generated the highest revenue among all categories.
+- Credit Card was the most preferred payment method.
 - Delivered orders accounted for the majority of total orders.
-- Revenue remained relatively stable throughout the year, with seasonal peaks.
-- A small group of customers contributed significantly to total revenue.
-- Brand-wise analysis identified the strongest-performing brands.
-- Product-level analysis highlighted the highest revenue-generating products.
+- Revenue showed stable performance with seasonal peaks.
+- A small group of customers contributed significantly to overall revenue.
+- Brand-wise analysis identified top-performing brands.
+- Product analysis highlighted the highest revenue-generating products.
 
 ---
 
 # 🚀 Skills Demonstrated
 
-- SQL Query Writing
-- Database Design
+- SQL
+- PostgreSQL
+- Python
 - Data Cleaning
 - Exploratory Data Analysis
 - Data Visualization
 - Business Intelligence
 - Dashboard Development
-- KPI Design
+- Power BI
 - Analytical Thinking
 
 ---
